@@ -1,0 +1,17 @@
+.body{
+    background-color: white;
+    font: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+#container{
+    display: flex;
+    align-items: center;
+    margin-left: 25%;
+}
+
+#form{
+    width: 50%;
+    height: 50%;
+}
